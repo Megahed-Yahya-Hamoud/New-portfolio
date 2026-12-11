@@ -78,7 +78,8 @@ const projects = [
         technologies_used: ["React.js", "JavaScript", "mantine framework", "CSS", "JSON-server"],
         image: "Data/APIs/projects-api/images/SportStore.png",
         website_link: "https://new-sport-store.vercel.app/",
-        video_link: "https://drive.google.com/file/d/15HqINueFu4Af6aYowSbhaBeBBnikshLu/view?usp=sharing"
+        video_link: "https://new-sport-store-liard.vercel.app/",
+        video_link_1: "https://drive.google.com/file/d/15HqINueFu4Af6aYowSbhaBeBBnikshLu/view?usp=sharing"
     },
     {
         id: 10, 
