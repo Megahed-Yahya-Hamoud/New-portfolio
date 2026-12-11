@@ -6,7 +6,8 @@ const projects = [
         technologies_used: ["React.js", "Typescript", "JavaScript", "mantine framework", "CSS", "JSON-server"],
         image: "Data/APIs/projects-api/images/intern-hub.png",
         website_link: "https://internships-nine.vercel.app/en",
-        video_link: "https://drive.google.com/file/d/1D-XmYiB4bpvrTTgc22zCSw_iVFEsXRYV/view?usp=sharing"
+        video_link: "https://intern-ships-iota.vercel.app/en",
+        video_link_1: "https://drive.google.com/file/d/1D-XmYiB4bpvrTTgc22zCSw_iVFEsXRYV/view?usp=sharing"
     },
     {
         id: 2, 
