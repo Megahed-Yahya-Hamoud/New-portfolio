@@ -3,16 +3,17 @@ const projects = [
         id: 1, 
         name: "Intern Hub",
         hint: "Web",
-        technologies_used: ["React.js", "Typescript", "JavaScript", "mantine framework", "CSS", "JSON-server"],
+        technologies_used: ["React.js", "Typescript", "Mantine UI", "Mongez", "Formik", "Yup", "CSS Modules", "JSON-server","REST API"],
         image: "Data/APIs/projects-api/images/intern-hub.png",
         website_link: "https://internships-nine.vercel.app/en",
-        video_link: "https://drive.google.com/file/d/1D-XmYiB4bpvrTTgc22zCSw_iVFEsXRYV/view?usp=sharing"
+        video_link: "https://intern-ships-iota.vercel.app/en",
+        video_link_1: "https://drive.google.com/file/d/1D-XmYiB4bpvrTTgc22zCSw_iVFEsXRYV/view?usp=sharing"
     },
     {
         id: 2, 
         name: "E-commerce",
         hint: "Web",
-        technologies_used: ["React.js", "JavaScript", "mantine framework", "CSS", "JSON-server"],
+        technologies_used: ["React.js", "JavaScript", "Mantine UI", "CSS", "JSON-server"],
         image: "Data/APIs/projects-api/images/E-commerce - Google Chrome 3_19_2025 2_13_07 AM.png",
         website_link: "https://simple-e-commerce-ihg01psia-megaheds-projects.vercel.app/",
         video_link: "https://drive.google.com/file/d/11koWaIKTKtJf3MHmJV3sJs32KRtVZbaf/view?usp=sharing"
@@ -75,10 +76,10 @@ const projects = [
         id: 9, 
         name: "Sports Store",
         hint: "Web",
-        technologies_used: ["React.js", "JavaScript", "mantine framework", "CSS", "JSON-server"],
+        technologies_used: ["React.js", "JavaScript", "Mantine UI", "CSS", "JSON-server"],
         image: "Data/APIs/projects-api/images/SportStore.png",
-        website_link: "https://new-sport-store.vercel.app/",
-        video_link: "https://drive.google.com/file/d/15HqINueFu4Af6aYowSbhaBeBBnikshLu/view?usp=sharing"
+        website_link: "",
+        video_link: "https://drive.google.com/file/d/15FLel4YG_y8JJjOL7zAMW4Tw6Qdkg5f0/view?usp=sharing"
     },
     {
         id: 10, 
@@ -91,13 +92,40 @@ const projects = [
     },
     {
         id: 11, 
+        name: "Rolex",
+        hint: "Web",
+        technologies_used: ["React", "Vite", "CSS Modules", "JavaScript" ],
+        image: "Data/APIs/projects-api/images/rolex.png",
+        website_link: "https://rolex-lemon.vercel.app",
+        video_link: "https://rolex-lemon.vercel.app"
+    },
+    {
+        id: 12, 
         name: "Dashboard",
         hint: "Design",
         technologies_used: ["Figma"],
         image: "Data/APIs/projects-api/images/dashboard.png",
         website_link: "https://www.figma.com/design/d59UisZdyTDfRrCRLz1KQB/Untitled?node-id=0-1&t=0w3ARH2OymrrRLKK-0",
         video_link: "https://drive.google.com/file/d/1dWsUJD4JfgAhx-HOnd9Jhssk6L62JCU4/view?usp=sharing"
-    }
+    },
+    {
+        id: 13, 
+        name: "Internships Portal (Nordic Slate)",
+        hint: "Web",
+        technologies_used: ["React.js", "TypeScript", "Vite", "React Router v6", "Axios", "Context API", "CSS Design Tokens", "JSON-server API"],
+        image: "Data/APIs/projects-api/images/Internships_Portal_(Nordic Slate).png",
+        website_link: "https://internships-nordic-slate-1.vercel.app/",
+        video_link: "https://internships-nordic-slate-1.vercel.app/",
+    },
+    {
+        id: 14, 
+        name: "Career Directory (Executive Meridian)",
+        hint: "Web",
+        technologies_used: ["React.js", "TypeScript", "Vite", "React Router v6", "Axios", "Context API", "CSS Design Tokens", "JSON-server API"],
+        image: "Data/APIs/projects-api/images/Career_Directory_(Executive Meridian).png",
+        website_link: "https://internships-executive-meridian-2.vercel.app/",
+        video_link: "https://internships-executive-meridian-2.vercel.app/",
+    },
 ]
 
 export default projects ;
