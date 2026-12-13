@@ -34,7 +34,8 @@ const projects = [
         technologies_used: ["HTML", "CSS", "JavaScript"],
         image: "Data/APIs/projects-api/images/Age Calculator - Google Chrome 2024-07-14 23-55-32.mp4 12_17_2024 11_41_58 AM.png",
         website_link: "https://megahed-yahya-hamoud.github.io/Age_calculate/",
-        video_link: "https://drive.google.com/file/d/17boVjtycmRJXNXhyAQ_T3y-5VBHu1BU3/view?usp=sharing"
+        video_link: "https://megahed-yahya-hamoud.github.io/Age_calculate/",
+        video_link_1: "https://drive.google.com/file/d/17boVjtycmRJXNXhyAQ_T3y-5VBHu1BU3/view?usp=sharing"
     },
     {
         id: 5, 
@@ -61,7 +62,8 @@ const projects = [
         technologies_used: ["HTML", "CSS", "JavaScript"],
         image: "Data/APIs/projects-api/images/To-Do List - Google Chrome 3_17_2025 5_09_26 PM.png",
         website_link: "https://megahed-yahya-hamoud.github.io/To-Do-list/",
-        video_link: "https://drive.google.com/file/d/1i1CFi5LjRv154pz39RqmYeOGNzFJ1cUI/view?usp=sharing"
+        video_link: "https://megahed-yahya-hamoud.github.io/To-Do-list/",
+        video_link_1: "https://drive.google.com/file/d/1i1CFi5LjRv154pz39RqmYeOGNzFJ1cUI/view?usp=sharing"
     },
     {
         id: 8, 
@@ -70,7 +72,8 @@ const projects = [
         technologies_used: ["HTML", "CSS", "Bootstrap", "JavaScript"],
         image: "Data/APIs/projects-api/images/pato.png",
         website_link: "https://megahed-yahya-hamoud.github.io/Pato/",
-        video_link: "https://drive.google.com/file/d/1LyFqW8_hKW9LIlMIlA5nSKk05aNZvpFR/view?usp=sharing"
+        video_link: "https://megahed-yahya-hamoud.github.io/Pato/",
+        video_link_1: "https://drive.google.com/file/d/1LyFqW8_hKW9LIlMIlA5nSKk05aNZvpFR/view?usp=sharing"
     },
     {
         id: 9, 
@@ -78,8 +81,9 @@ const projects = [
         hint: "Web",
         technologies_used: ["React.js", "JavaScript", "Mantine UI", "CSS", "JSON-server"],
         image: "Data/APIs/projects-api/images/SportStore.png",
-        website_link: "",
-        video_link: "https://drive.google.com/file/d/15FLel4YG_y8JJjOL7zAMW4Tw6Qdkg5f0/view?usp=sharing"
+        website_link: "https://new-sport-store-liard.vercel.app/",
+        video_link: "https://new-sport-store-liard.vercel.app/",
+        video_link_1: "https://drive.google.com/file/d/15FLel4YG_y8JJjOL7zAMW4Tw6Qdkg5f0/view?usp=sharing"
     },
     {
         id: 10, 
@@ -88,7 +92,8 @@ const projects = [
         technologies_used: ["HTML", "CSS", "Bootstrap", "JavaScript"],
         image: "Data/APIs/projects-api/images/portfolio.png",
         website_link: "https://megahed-yahya-hamoud.github.io/Portfolio/",
-        video_link: "https://drive.google.com/file/d/1MhGiGf6cPvDauuXha0eGSN9s8yCnqZVw/view?usp=sharing"
+        video_link: "https://megahed-yahya-hamoud.github.io/Portfolio/",
+        video_link_1: "https://drive.google.com/file/d/1MhGiGf6cPvDauuXha0eGSN9s8yCnqZVw/view?usp=sharing"
     },
     {
         id: 11, 
@@ -119,7 +124,7 @@ const projects = [
     },
     {
         id: 14, 
-        name: "Career Directory (Executive Meridian)",
+        name: "Career-Directory (Executive Meridian)",
         hint: "Web",
         technologies_used: ["React.js", "TypeScript", "Vite", "React Router v6", "Axios", "Context API", "CSS Design Tokens", "JSON-server API"],
         image: "Data/APIs/projects-api/images/Career-Directory-(Executive Meridian).png",
