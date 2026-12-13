@@ -21,7 +21,7 @@ projects.forEach((project) => {
                   <p class="projects__description" style="height:33.6px;">${project.technologies_used.join(", ")}</p>
                 </div>
 
-                <div class="projects__image" style="background-image:url('${project.image}');" >
+                <div class="projects__image" style="background-image:url('${encodeURI(project.image)}');" >
                 
                   <a href="${project.video_link}" target="_blank" class="projects__button">
                     <i class="fa-solid fa-arrow-up-right-from-square"></i>

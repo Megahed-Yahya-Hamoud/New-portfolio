@@ -122,7 +122,7 @@ const projects = [
         name: "Career Directory (Executive Meridian)",
         hint: "Web",
         technologies_used: ["React.js", "TypeScript", "Vite", "React Router v6", "Axios", "Context API", "CSS Design Tokens", "JSON-server API"],
-        image: "Data/APIs/projects-api/images/Career-Directo(Executive Meridian).png",
+        image: "Data/APIs/projects-api/images/Career-Directory-(Executive Meridian).png",
         website_link: "https://internships-executive-meridian-2.vercel.app/",
         video_link: "https://internships-executive-meridian-2.vercel.app/",
     },
