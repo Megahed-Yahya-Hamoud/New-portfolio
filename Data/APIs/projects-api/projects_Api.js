@@ -118,6 +118,15 @@ const projects = [
         website_link: "https://internships-nordic-slate-1.vercel.app/",
         video_link: "https://internships-nordic-slate-1.vercel.app/",
     },
+    {
+        id: 14, 
+        name: "Career Directory (Executive Meridian)",
+        hint: "Web",
+        technologies_used: ["React.js", "TypeScript", "Vite", "React Router v6", "Axios", "Context API", "CSS Design Tokens", "JSON-server API"],
+        image: "Data/APIs/projects-api/images/Career_Directory_(Executive Meridian).png",
+        website_link: "https://internships-executive-meridian-2.vercel.app/",
+        video_link: "https://internships-executive-meridian-2.vercel.app/",
+    },
 ]
 
 export default projects ;
